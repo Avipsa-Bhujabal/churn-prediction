@@ -1,0 +1,1612 @@
+PlanID,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod
+1,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check
+2,DSL,Yes,No,Yes,No,No,No,One year,No,Mailed check
+3,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Mailed check
+4,DSL,Yes,No,Yes,Yes,No,No,One year,No,Bank transfer (automatic)
+5,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check
+6,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check
+7,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+8,DSL,Yes,No,No,No,No,No,Month-to-month,No,Mailed check
+9,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+10,DSL,Yes,Yes,No,No,No,No,One year,No,Bank transfer (automatic)
+11,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Mailed check
+12,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic)
+13,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Credit card (automatic)
+14,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+15,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+16,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+17,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check
+18,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic)
+19,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic)
+20,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check
+21,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check
+22,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic)
+23,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check
+24,DSL,No,Yes,No,Yes,No,No,Two year,Yes,Credit card (automatic)
+25,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic)
+26,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+27,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check
+28,DSL,No,Yes,No,No,No,No,Month-to-month,No,Electronic check
+29,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+30,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check
+31,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Credit card (automatic)
+32,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+33,DSL,Yes,Yes,Yes,Yes,No,No,One year,No,Mailed check
+34,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic)
+35,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic)
+36,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,No,Bank transfer (automatic)
+37,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic)
+38,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check
+39,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+40,DSL,No,Yes,No,No,No,No,One year,No,Mailed check
+41,DSL,Yes,Yes,No,No,Yes,No,Two year,Yes,Credit card (automatic)
+42,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic)
+43,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check
+44,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check
+45,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check
+46,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check
+47,DSL,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+48,DSL,Yes,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic)
+49,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check
+50,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+51,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+52,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic)
+53,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,Yes,Credit card (automatic)
+54,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check
+55,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic)
+56,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check
+57,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+58,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+59,DSL,Yes,Yes,Yes,No,No,No,Two year,No,Bank transfer (automatic)
+60,DSL,No,No,Yes,Yes,No,No,One year,Yes,Credit card (automatic)
+61,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check
+62,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+63,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Electronic check
+64,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Mailed check
+65,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic)
+66,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Mailed check
+67,DSL,No,No,No,Yes,No,No,Month-to-month,No,Mailed check
+68,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check
+69,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+70,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic)
+71,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+72,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,No,Electronic check
+73,DSL,No,No,No,No,No,Yes,One year,No,Credit card (automatic)
+74,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Mailed check
+75,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check
+76,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic)
+77,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Electronic check
+78,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+79,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+80,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+81,DSL,Yes,No,No,No,Yes,No,One year,Yes,Bank transfer (automatic)
+82,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check
+83,DSL,No,No,No,No,Yes,No,Month-to-month,No,Mailed check
+84,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic)
+85,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Electronic check
+86,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check
+87,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+88,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+89,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check
+90,DSL,Yes,Yes,No,Yes,No,No,One year,Yes,Credit card (automatic)
+91,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check
+92,Fiber optic,No,No,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic)
+93,DSL,No,Yes,Yes,No,Yes,No,One year,No,Bank transfer (automatic)
+94,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+95,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check
+96,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Electronic check
+97,DSL,Yes,No,No,No,No,No,One year,No,Mailed check
+98,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Mailed check
+99,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check
+100,DSL,Yes,No,Yes,Yes,No,No,One year,No,Credit card (automatic)
+101,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check
+102,DSL,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check
+103,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check
+104,DSL,Yes,No,No,No,No,No,Two year,No,Bank transfer (automatic)
+105,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check
+106,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check
+107,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+108,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic)
+109,Fiber optic,Yes,No,No,Yes,Yes,No,Two year,Yes,Electronic check
+110,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check
+111,DSL,Yes,Yes,No,No,Yes,Yes,One year,Yes,Electronic check
+112,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+113,DSL,No,No,No,Yes,No,No,Two year,No,Bank transfer (automatic)
+114,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check
+115,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check
+116,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic)
+117,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+118,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check
+119,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,No,Electronic check
+120,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+121,Fiber optic,Yes,Yes,No,No,No,No,One year,Yes,Credit card (automatic)
+122,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,Yes,Credit card (automatic)
+123,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check
+124,DSL,No,Yes,Yes,No,Yes,No,One year,No,Credit card (automatic)
+125,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check
+126,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+127,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Mailed check
+128,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic)
+129,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Electronic check
+130,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+131,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+132,DSL,Yes,No,Yes,No,Yes,No,Two year,No,Mailed check
+133,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check
+134,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Electronic check
+135,DSL,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic)
+136,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+137,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+138,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check
+139,Fiber optic,Yes,No,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic)
+140,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+141,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic)
+142,DSL,No,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic)
+143,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic)
+144,DSL,Yes,No,Yes,No,Yes,Yes,One year,No,Credit card (automatic)
+145,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check
+146,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Mailed check
+147,DSL,No,No,No,Yes,No,No,Month-to-month,No,Electronic check
+148,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check
+149,DSL,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic)
+150,DSL,Yes,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic)
+151,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Credit card (automatic)
+152,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check
+153,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+154,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+155,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,No,Electronic check
+156,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+157,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic)
+158,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Bank transfer (automatic)
+159,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic)
+160,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check
+161,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+162,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic)
+163,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+164,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic)
+165,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic)
+166,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+167,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic)
+168,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Mailed check
+169,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check
+170,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic)
+171,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+172,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+173,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic)
+174,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check
+175,DSL,No,No,No,Yes,No,No,Two year,Yes,Mailed check
+176,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+177,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+178,DSL,Yes,No,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+179,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Electronic check
+180,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check
+181,DSL,No,No,Yes,No,No,Yes,One year,No,Mailed check
+182,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check
+183,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Electronic check
+184,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Electronic check
+185,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check
+186,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check
+187,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic)
+188,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check
+189,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check
+190,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic)
+191,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check
+192,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check
+193,DSL,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic)
+194,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Mailed check
+195,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Mailed check
+196,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check
+197,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+198,DSL,Yes,Yes,No,Yes,No,No,Two year,Yes,Electronic check
+199,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Electronic check
+200,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check
+201,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check
+202,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+203,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+204,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check
+205,Fiber optic,No,No,No,No,No,No,One year,Yes,Credit card (automatic)
+206,DSL,Yes,Yes,Yes,No,No,No,One year,No,Mailed check
+207,Fiber optic,No,Yes,Yes,Yes,No,No,One year,No,Mailed check
+208,Fiber optic,No,No,Yes,No,No,No,Two year,No,Electronic check
+209,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check
+210,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Mailed check
+211,DSL,No,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+212,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check
+213,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+214,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Mailed check
+215,DSL,No,No,Yes,Yes,Yes,Yes,Two year,No,Mailed check
+216,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check
+217,DSL,Yes,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic)
+218,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic)
+219,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check
+220,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic)
+221,DSL,Yes,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic)
+222,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+223,DSL,Yes,Yes,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic)
+224,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+225,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+226,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check
+227,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check
+228,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check
+229,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Credit card (automatic)
+230,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Mailed check
+231,DSL,No,Yes,Yes,Yes,No,Yes,One year,Yes,Bank transfer (automatic)
+232,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check
+233,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check
+234,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic)
+235,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+236,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+237,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check
+238,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,No,Bank transfer (automatic)
+239,DSL,No,No,No,No,No,No,One year,No,Mailed check
+240,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+241,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check
+242,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check
+243,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check
+244,DSL,Yes,No,No,No,No,No,Month-to-month,No,Credit card (automatic)
+245,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Electronic check
+246,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+247,DSL,No,No,Yes,No,No,No,One year,No,Credit card (automatic)
+248,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic)
+249,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+250,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+251,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+252,DSL,Yes,No,No,Yes,No,No,Two year,No,Mailed check
+253,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,Yes,Credit card (automatic)
+254,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+255,Fiber optic,No,No,Yes,Yes,No,No,One year,No,Electronic check
+256,Fiber optic,No,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic)
+257,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+258,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,Yes,Electronic check
+259,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check
+260,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+261,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+262,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+263,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic)
+264,DSL,Yes,No,No,Yes,No,No,One year,No,Bank transfer (automatic)
+265,Fiber optic,Yes,No,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic)
+266,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check
+267,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check
+268,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic)
+269,Fiber optic,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic)
+270,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Electronic check
+271,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,No,Credit card (automatic)
+272,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic)
+273,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+274,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Electronic check
+275,DSL,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+276,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check
+277,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+278,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+279,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Mailed check
+280,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic)
+281,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Mailed check
+282,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check
+283,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+284,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check
+285,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic)
+286,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+287,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check
+288,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+289,DSL,No,No,No,Yes,No,Yes,Two year,Yes,Mailed check
+290,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,No,Electronic check
+291,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Electronic check
+292,DSL,No,No,No,No,No,Yes,Month-to-month,No,Electronic check
+293,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check
+294,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Mailed check
+295,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check
+296,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic)
+297,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+298,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+299,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Credit card (automatic)
+300,DSL,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic)
+301,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check
+302,DSL,No,Yes,No,No,No,Yes,One year,No,Bank transfer (automatic)
+303,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic)
+304,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,No,Mailed check
+305,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+306,Fiber optic,Yes,No,No,No,No,No,Two year,Yes,Credit card (automatic)
+307,DSL,Yes,No,No,No,No,Yes,One year,No,Bank transfer (automatic)
+308,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic)
+309,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check
+310,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check
+311,Fiber optic,Yes,No,Yes,Yes,No,Yes,One year,No,Credit card (automatic)
+312,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check
+313,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+314,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+315,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+316,DSL,Yes,No,No,Yes,No,No,One year,No,Mailed check
+317,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic)
+318,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check
+319,Fiber optic,Yes,No,Yes,No,Yes,No,One year,No,Electronic check
+320,Fiber optic,No,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic)
+321,Fiber optic,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic)
+322,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+323,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check
+324,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+325,DSL,Yes,Yes,Yes,No,No,No,One year,Yes,Mailed check
+326,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic)
+327,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check
+328,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic)
+329,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check
+330,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+331,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic)
+332,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+333,DSL,Yes,No,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic)
+334,DSL,Yes,Yes,No,Yes,Yes,No,One year,No,Mailed check
+335,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check
+336,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Electronic check
+337,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic)
+338,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic)
+339,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic)
+340,DSL,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic)
+341,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,No,Electronic check
+342,DSL,Yes,Yes,No,Yes,Yes,No,Two year,No,Credit card (automatic)
+343,DSL,No,Yes,Yes,Yes,No,No,One year,Yes,Credit card (automatic)
+344,DSL,No,Yes,No,Yes,No,No,Two year,No,Bank transfer (automatic)
+345,DSL,No,No,Yes,Yes,No,Yes,One year,No,Credit card (automatic)
+346,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Credit card (automatic)
+347,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check
+348,Fiber optic,Yes,No,Yes,No,Yes,No,One year,No,Bank transfer (automatic)
+349,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check
+350,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Mailed check
+351,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check
+352,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+353,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Credit card (automatic)
+354,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic)
+355,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Mailed check
+356,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Mailed check
+357,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Mailed check
+358,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Credit card (automatic)
+359,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+360,Fiber optic,No,No,No,No,No,No,One year,Yes,Bank transfer (automatic)
+361,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Electronic check
+362,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+363,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+364,DSL,No,No,No,Yes,No,No,One year,No,Credit card (automatic)
+365,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+366,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+367,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Mailed check
+368,DSL,No,No,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic)
+369,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic)
+370,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+371,Fiber optic,Yes,Yes,Yes,No,No,No,One year,Yes,Electronic check
+372,Fiber optic,No,No,Yes,No,Yes,No,One year,Yes,Electronic check
+373,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,No,Electronic check
+374,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic)
+375,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Credit card (automatic)
+376,DSL,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic)
+377,DSL,Yes,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+378,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+379,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+380,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check
+381,Fiber optic,No,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic)
+382,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check
+383,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check
+384,DSL,No,No,Yes,Yes,Yes,No,One year,Yes,Electronic check
+385,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+386,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic)
+387,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Mailed check
+388,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+389,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic)
+390,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check
+391,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check
+392,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check
+393,DSL,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+394,DSL,Yes,Yes,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic)
+395,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic)
+396,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check
+397,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Bank transfer (automatic)
+398,DSL,No,No,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic)
+399,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Electronic check
+400,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+401,DSL,Yes,Yes,No,Yes,No,No,Two year,Yes,Mailed check
+402,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic)
+403,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Mailed check
+404,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,Yes,Mailed check
+405,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+406,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+407,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic)
+408,DSL,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic)
+409,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Electronic check
+410,Fiber optic,Yes,No,No,No,No,No,Two year,No,Bank transfer (automatic)
+411,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic)
+412,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic)
+413,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic)
+414,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Credit card (automatic)
+415,DSL,Yes,No,Yes,Yes,No,No,Two year,Yes,Mailed check
+416,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check
+417,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Electronic check
+418,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+419,Fiber optic,No,No,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic)
+420,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic)
+421,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic)
+422,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+423,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,Yes,Bank transfer (automatic)
+424,DSL,Yes,No,Yes,Yes,No,No,Two year,No,Bank transfer (automatic)
+425,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check
+426,DSL,Yes,Yes,No,No,No,Yes,One year,No,Mailed check
+427,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check
+428,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Electronic check
+429,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic)
+430,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Mailed check
+431,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,One year,Yes,Credit card (automatic)
+432,DSL,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+433,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic)
+434,DSL,Yes,Yes,No,Yes,No,No,One year,Yes,Bank transfer (automatic)
+435,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check
+436,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic)
+437,DSL,Yes,Yes,No,No,Yes,Yes,One year,No,Electronic check
+438,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Bank transfer (automatic)
+439,DSL,Yes,Yes,Yes,No,No,Yes,One year,Yes,Credit card (automatic)
+440,DSL,Yes,No,Yes,Yes,Yes,No,Two year,No,Credit card (automatic)
+441,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic)
+442,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Mailed check
+443,Fiber optic,No,No,No,Yes,No,No,One year,No,Credit card (automatic)
+444,Fiber optic,No,No,No,No,No,No,Two year,Yes,Credit card (automatic)
+445,DSL,No,Yes,No,Yes,Yes,No,Two year,Yes,Credit card (automatic)
+446,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+447,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+448,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check
+449,DSL,Yes,No,No,No,No,No,One year,No,Bank transfer (automatic)
+450,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check
+451,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,Yes,Credit card (automatic)
+452,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+453,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+454,Fiber optic,No,Yes,Yes,No,Yes,No,One year,No,Electronic check
+455,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check
+456,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Electronic check
+457,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,No,Credit card (automatic)
+458,DSL,Yes,No,Yes,Yes,No,Yes,One year,No,Credit card (automatic)
+459,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+460,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic)
+461,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+462,DSL,Yes,No,No,Yes,No,No,One year,No,Credit card (automatic)
+463,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check
+464,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+465,Fiber optic,Yes,Yes,No,Yes,No,No,One year,No,Electronic check
+466,Fiber optic,Yes,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic)
+467,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+468,DSL,No,No,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic)
+469,Fiber optic,No,No,No,No,No,Yes,One year,No,Electronic check
+470,Fiber optic,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic)
+471,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic)
+472,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic)
+473,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+474,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check
+475,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic)
+476,DSL,Yes,No,Yes,Yes,No,No,One year,No,Electronic check
+477,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+478,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+479,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check
+480,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check
+481,DSL,Yes,No,No,Yes,No,No,One year,Yes,Credit card (automatic)
+482,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+483,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Credit card (automatic)
+484,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check
+485,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Electronic check
+486,Fiber optic,No,No,No,Yes,No,No,One year,Yes,Credit card (automatic)
+487,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+488,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check
+489,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+490,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic)
+491,DSL,No,Yes,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic)
+492,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check
+493,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Credit card (automatic)
+494,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Mailed check
+495,DSL,Yes,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic)
+496,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check
+497,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic)
+498,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+499,Fiber optic,No,No,Yes,No,No,Yes,One year,No,Electronic check
+500,Fiber optic,No,Yes,No,Yes,No,No,Two year,No,Bank transfer (automatic)
+501,DSL,Yes,No,No,Yes,No,No,One year,Yes,Mailed check
+502,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Mailed check
+503,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+504,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+505,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+506,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check
+507,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check
+508,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Electronic check
+509,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic)
+510,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic)
+511,DSL,Yes,No,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic)
+512,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic)
+513,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Credit card (automatic)
+514,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+515,DSL,No,Yes,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic)
+516,DSL,Yes,No,No,Yes,No,No,One year,Yes,Bank transfer (automatic)
+517,DSL,Yes,No,No,No,No,No,One year,Yes,Electronic check
+518,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Bank transfer (automatic)
+519,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic)
+520,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check
+521,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic)
+522,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check
+523,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+524,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Mailed check
+525,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+526,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Electronic check
+527,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Mailed check
+528,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check
+529,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check
+530,Fiber optic,Yes,No,Yes,No,Yes,No,One year,No,Credit card (automatic)
+531,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check
+532,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+533,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+534,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check
+535,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Electronic check
+536,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check
+537,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic)
+538,DSL,Yes,No,Yes,Yes,Yes,No,One year,No,Credit card (automatic)
+539,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check
+540,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check
+541,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+542,DSL,No,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check
+543,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Mailed check
+544,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check
+545,DSL,No,No,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic)
+546,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic)
+547,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+548,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+549,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic)
+550,DSL,No,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+551,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+552,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+553,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Credit card (automatic)
+554,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+555,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic)
+556,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic)
+557,DSL,No,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+558,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,No,Electronic check
+559,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+560,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Electronic check
+561,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Mailed check
+562,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,No,Bank transfer (automatic)
+563,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+564,DSL,No,No,No,Yes,No,No,Two year,Yes,Credit card (automatic)
+565,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Credit card (automatic)
+566,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+567,DSL,No,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic)
+568,DSL,Yes,Yes,Yes,No,No,No,One year,Yes,Bank transfer (automatic)
+569,DSL,Yes,Yes,Yes,Yes,No,No,One year,Yes,Mailed check
+570,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+571,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check
+572,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check
+573,DSL,Yes,No,Yes,No,Yes,No,One year,Yes,Mailed check
+574,DSL,No,Yes,Yes,Yes,Yes,No,Two year,No,Credit card (automatic)
+575,DSL,Yes,No,Yes,Yes,No,Yes,One year,Yes,Bank transfer (automatic)
+576,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic)
+577,DSL,No,No,No,No,No,No,One year,Yes,Credit card (automatic)
+578,DSL,No,Yes,Yes,No,Yes,No,One year,Yes,Credit card (automatic)
+579,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check
+580,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check
+581,DSL,No,Yes,No,No,No,No,One year,Yes,Mailed check
+582,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic)
+583,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+584,DSL,Yes,No,Yes,No,Yes,Yes,Two year,No,Mailed check
+585,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check
+586,DSL,No,No,No,Yes,No,No,Two year,Yes,Bank transfer (automatic)
+587,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+588,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check
+589,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Electronic check
+590,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check
+591,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check
+592,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic)
+593,DSL,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Credit card (automatic)
+594,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Electronic check
+595,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+596,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+597,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+598,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+599,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic)
+600,DSL,Yes,No,Yes,Yes,Yes,No,Two year,No,Mailed check
+601,Fiber optic,Yes,Yes,Yes,No,No,No,One year,No,Bank transfer (automatic)
+602,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check
+603,DSL,Yes,No,Yes,Yes,No,Yes,Two year,No,Credit card (automatic)
+604,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check
+605,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic)
+606,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Electronic check
+607,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,Yes,Mailed check
+608,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+609,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check
+610,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check
+611,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check
+612,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Bank transfer (automatic)
+613,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Electronic check
+614,Fiber optic,No,No,Yes,Yes,Yes,No,Two year,No,Credit card (automatic)
+615,DSL,No,No,No,No,No,Yes,One year,No,Electronic check
+616,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,Yes,Electronic check
+617,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+618,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Credit card (automatic)
+619,DSL,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic)
+620,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Electronic check
+621,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check
+622,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+623,DSL,Yes,Yes,No,Yes,No,No,Two year,No,Mailed check
+624,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Electronic check
+625,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic)
+626,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check
+627,DSL,No,No,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic)
+628,DSL,Yes,Yes,Yes,Yes,No,No,One year,No,Bank transfer (automatic)
+629,DSL,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+630,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic)
+631,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,No,Electronic check
+632,DSL,Yes,Yes,No,Yes,No,No,Two year,Yes,Credit card (automatic)
+633,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,Yes,Mailed check
+634,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Credit card (automatic)
+635,DSL,Yes,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic)
+636,Fiber optic,No,Yes,Yes,Yes,No,No,One year,Yes,Electronic check
+637,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,No,Mailed check
+638,DSL,Yes,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic)
+639,DSL,Yes,Yes,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic)
+640,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Electronic check
+641,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+642,DSL,Yes,Yes,Yes,No,No,No,Two year,No,Mailed check
+643,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+644,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+645,Fiber optic,Yes,No,Yes,Yes,No,No,One year,No,Electronic check
+646,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check
+647,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check
+648,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Mailed check
+649,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic)
+650,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+651,DSL,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic)
+652,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+653,DSL,Yes,Yes,Yes,No,No,Yes,Two year,No,Credit card (automatic)
+654,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Electronic check
+655,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+656,DSL,Yes,No,No,Yes,No,Yes,Two year,Yes,Mailed check
+657,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic)
+658,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+659,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic)
+660,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check
+661,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Credit card (automatic)
+662,DSL,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+663,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,Yes,Electronic check
+664,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Electronic check
+665,DSL,No,No,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic)
+666,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check
+667,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check
+668,DSL,No,No,Yes,No,No,No,One year,Yes,Mailed check
+669,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,No,Electronic check
+670,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Mailed check
+671,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Credit card (automatic)
+672,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,No,Mailed check
+673,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+674,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic)
+675,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic)
+676,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,No,Mailed check
+677,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic)
+678,DSL,No,No,No,Yes,Yes,Yes,One year,Yes,Mailed check
+679,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic)
+680,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+681,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic)
+682,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+683,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+684,DSL,No,No,Yes,Yes,No,No,One year,No,Mailed check
+685,DSL,Yes,Yes,No,Yes,No,Yes,One year,Yes,Credit card (automatic)
+686,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+687,DSL,Yes,Yes,No,Yes,No,No,One year,Yes,Mailed check
+688,DSL,No,Yes,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic)
+689,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic)
+690,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic)
+691,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+692,DSL,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+693,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Credit card (automatic)
+694,DSL,No,No,Yes,Yes,No,Yes,One year,Yes,Electronic check
+695,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check
+696,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check
+697,DSL,Yes,Yes,Yes,Yes,No,No,One year,No,Electronic check
+698,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+699,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic)
+700,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,No,Electronic check
+701,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic)
+702,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check
+703,DSL,No,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+704,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic)
+705,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Electronic check
+706,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check
+707,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+708,DSL,Yes,No,No,Yes,Yes,No,One year,No,Bank transfer (automatic)
+709,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+710,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check
+711,DSL,No,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic)
+712,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic)
+713,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check
+714,DSL,No,Yes,Yes,No,No,Yes,One year,No,Bank transfer (automatic)
+715,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check
+716,DSL,Yes,No,No,No,Yes,No,One year,No,Bank transfer (automatic)
+717,DSL,Yes,No,No,Yes,Yes,Yes,One year,No,Credit card (automatic)
+718,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check
+719,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic)
+720,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Electronic check
+721,Fiber optic,No,Yes,Yes,No,Yes,No,One year,No,Credit card (automatic)
+722,DSL,Yes,Yes,No,Yes,No,No,Two year,No,Credit card (automatic)
+723,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Electronic check
+724,DSL,Yes,Yes,No,Yes,No,Yes,One year,No,Mailed check
+725,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic)
+726,DSL,Yes,Yes,Yes,No,No,Yes,Two year,No,Bank transfer (automatic)
+727,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check
+728,Fiber optic,No,Yes,Yes,No,No,No,Two year,Yes,Credit card (automatic)
+729,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check
+730,DSL,Yes,Yes,No,Yes,No,No,One year,No,Mailed check
+731,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Mailed check
+732,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Mailed check
+733,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,No,Electronic check
+734,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic)
+735,DSL,No,Yes,No,Yes,No,Yes,Two year,No,Credit card (automatic)
+736,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check
+737,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check
+738,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check
+739,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+740,DSL,No,Yes,No,Yes,Yes,No,One year,Yes,Electronic check
+741,Fiber optic,No,Yes,No,Yes,No,No,Two year,Yes,Electronic check
+742,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+743,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Electronic check
+744,Fiber optic,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic)
+745,DSL,No,No,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic)
+746,DSL,No,Yes,No,No,No,No,One year,Yes,Electronic check
+747,DSL,Yes,Yes,Yes,No,No,Yes,One year,No,Credit card (automatic)
+748,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic)
+749,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check
+750,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Electronic check
+751,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+752,Fiber optic,No,No,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic)
+753,DSL,Yes,No,No,No,No,No,One year,No,Credit card (automatic)
+754,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic)
+755,DSL,No,No,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic)
+756,Fiber optic,No,Yes,No,Yes,No,No,Two year,Yes,Bank transfer (automatic)
+757,DSL,No,No,Yes,No,No,No,One year,No,Bank transfer (automatic)
+758,DSL,Yes,No,Yes,Yes,No,Yes,Two year,No,Mailed check
+759,DSL,No,No,Yes,No,No,Yes,One year,No,Credit card (automatic)
+760,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check
+761,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+762,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+763,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+764,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check
+765,DSL,Yes,Yes,Yes,No,No,No,Two year,No,Credit card (automatic)
+766,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,Yes,Credit card (automatic)
+767,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+768,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check
+769,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+770,DSL,Yes,Yes,Yes,No,Yes,No,One year,No,Credit card (automatic)
+771,DSL,No,Yes,Yes,No,No,No,One year,Yes,Bank transfer (automatic)
+772,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic)
+773,DSL,Yes,No,Yes,Yes,No,No,Two year,No,Credit card (automatic)
+774,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check
+775,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+776,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Credit card (automatic)
+777,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+778,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic)
+779,DSL,Yes,No,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic)
+780,DSL,No,Yes,Yes,No,No,No,One year,No,Bank transfer (automatic)
+781,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+782,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Electronic check
+783,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check
+784,DSL,No,Yes,No,Yes,No,No,One year,No,Credit card (automatic)
+785,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+786,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Credit card (automatic)
+787,DSL,No,No,No,Yes,Yes,No,Month-to-month,No,Electronic check
+788,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check
+789,DSL,No,No,Yes,No,No,No,Month-to-month,No,Mailed check
+790,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic)
+791,DSL,No,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic)
+792,DSL,No,No,No,No,No,Yes,Month-to-month,No,Mailed check
+793,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+794,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+795,DSL,No,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic)
+796,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+797,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Electronic check
+798,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic)
+799,DSL,Yes,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic)
+800,DSL,Yes,Yes,No,No,No,No,One year,Yes,Mailed check
+801,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check
+802,DSL,Yes,No,Yes,No,Yes,Yes,Two year,No,Electronic check
+803,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check
+804,DSL,No,Yes,Yes,Yes,Yes,No,Two year,No,Mailed check
+805,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+806,DSL,Yes,No,No,Yes,Yes,Yes,One year,No,Mailed check
+807,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic)
+808,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+809,DSL,Yes,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic)
+810,DSL,No,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic)
+811,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+812,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check
+813,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic)
+814,DSL,Yes,No,No,Yes,Yes,No,Two year,No,Credit card (automatic)
+815,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check
+816,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Mailed check
+817,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check
+818,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic)
+819,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Electronic check
+820,DSL,Yes,Yes,No,No,Yes,Yes,One year,Yes,Mailed check
+821,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Mailed check
+822,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Electronic check
+823,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic)
+824,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Credit card (automatic)
+825,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic)
+826,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+827,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+828,DSL,No,No,Yes,No,No,No,Month-to-month,No,Electronic check
+829,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Mailed check
+830,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,No,Credit card (automatic)
+831,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+832,DSL,No,No,No,Yes,No,Yes,One year,No,Credit card (automatic)
+833,DSL,No,No,Yes,No,No,No,One year,No,Electronic check
+834,DSL,No,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic)
+835,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Mailed check
+836,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic)
+837,Fiber optic,Yes,No,Yes,Yes,No,Yes,One year,Yes,Electronic check
+838,DSL,Yes,No,No,No,No,Yes,One year,No,Credit card (automatic)
+839,DSL,Yes,No,No,Yes,No,No,One year,No,Electronic check
+840,Fiber optic,No,Yes,Yes,No,No,Yes,One year,Yes,Credit card (automatic)
+841,DSL,Yes,No,No,No,Yes,Yes,Two year,Yes,Electronic check
+842,DSL,Yes,Yes,Yes,No,No,No,One year,Yes,Electronic check
+843,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+844,Fiber optic,Yes,Yes,No,No,Yes,No,One year,Yes,Electronic check
+845,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic)
+846,DSL,Yes,No,Yes,No,No,Yes,One year,No,Mailed check
+847,DSL,No,No,Yes,No,Yes,Yes,Two year,No,Electronic check
+848,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+849,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic)
+850,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic)
+851,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Mailed check
+852,DSL,Yes,No,Yes,Yes,No,No,One year,Yes,Electronic check
+853,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic)
+854,Fiber optic,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic)
+855,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+856,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check
+857,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Electronic check
+858,DSL,No,No,Yes,Yes,No,No,One year,Yes,Mailed check
+859,DSL,No,Yes,No,No,Yes,No,One year,No,Electronic check
+860,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic)
+861,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Mailed check
+862,DSL,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic)
+863,DSL,No,Yes,No,No,Yes,No,One year,Yes,Electronic check
+864,DSL,No,Yes,No,Yes,No,No,Two year,No,Mailed check
+865,DSL,Yes,Yes,Yes,No,Yes,No,One year,Yes,Credit card (automatic)
+866,DSL,Yes,No,No,Yes,No,No,Two year,No,Credit card (automatic)
+867,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check
+868,DSL,Yes,Yes,Yes,Yes,No,No,One year,No,Credit card (automatic)
+869,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic)
+870,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+871,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check
+872,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+873,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check
+874,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Electronic check
+875,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic)
+876,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Mailed check
+877,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+878,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check
+879,Fiber optic,No,No,Yes,No,No,No,Two year,Yes,Credit card (automatic)
+880,DSL,Yes,Yes,No,No,No,No,Two year,No,Credit card (automatic)
+881,DSL,No,Yes,No,Yes,Yes,No,One year,Yes,Mailed check
+882,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic)
+883,DSL,No,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+884,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,No,Bank transfer (automatic)
+885,Fiber optic,No,Yes,No,Yes,No,Yes,One year,No,Electronic check
+886,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Electronic check
+887,DSL,Yes,No,Yes,No,Yes,No,One year,Yes,Credit card (automatic)
+888,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic)
+889,DSL,Yes,No,Yes,No,No,No,Month-to-month,Yes,Mailed check
+890,DSL,Yes,No,Yes,No,No,Yes,One year,No,Credit card (automatic)
+891,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+892,DSL,Yes,No,Yes,Yes,No,No,Two year,No,Mailed check
+893,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic)
+894,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic)
+895,Fiber optic,No,Yes,Yes,Yes,No,No,Two year,No,Bank transfer (automatic)
+896,DSL,Yes,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic)
+897,DSL,Yes,Yes,Yes,No,No,Yes,One year,No,Mailed check
+898,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+899,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check
+900,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic)
+901,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,No,Credit card (automatic)
+902,DSL,No,No,No,Yes,No,No,One year,Yes,Credit card (automatic)
+903,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+904,DSL,Yes,Yes,No,Yes,No,No,One year,No,Credit card (automatic)
+905,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Electronic check
+906,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Credit card (automatic)
+907,Fiber optic,Yes,Yes,No,No,No,Yes,One year,No,Credit card (automatic)
+908,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic)
+909,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+910,Fiber optic,Yes,Yes,No,No,Yes,No,One year,Yes,Credit card (automatic)
+911,DSL,No,Yes,No,Yes,No,No,One year,No,Mailed check
+912,DSL,No,No,Yes,Yes,No,No,One year,No,Bank transfer (automatic)
+913,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic)
+914,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+915,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic)
+916,Fiber optic,Yes,Yes,Yes,No,No,No,One year,Yes,Credit card (automatic)
+917,DSL,Yes,No,Yes,No,No,No,Two year,Yes,Mailed check
+918,DSL,Yes,No,Yes,Yes,No,Yes,One year,No,Mailed check
+919,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Electronic check
+920,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Mailed check
+921,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,No,Electronic check
+922,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+923,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Mailed check
+924,DSL,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Credit card (automatic)
+925,Fiber optic,No,No,No,Yes,No,Yes,One year,Yes,Electronic check
+926,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Electronic check
+927,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,No,Mailed check
+928,DSL,Yes,Yes,Yes,No,Yes,No,One year,No,Mailed check
+929,DSL,Yes,No,No,Yes,Yes,Yes,One year,No,Electronic check
+930,Fiber optic,Yes,No,Yes,No,No,Yes,One year,No,Bank transfer (automatic)
+931,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Credit card (automatic)
+932,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+933,DSL,Yes,No,No,No,Yes,Yes,Two year,No,Credit card (automatic)
+934,DSL,No,No,No,Yes,Yes,No,Two year,Yes,Electronic check
+935,DSL,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic)
+936,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Mailed check
+937,DSL,Yes,No,Yes,No,Yes,Yes,One year,No,Electronic check
+938,DSL,Yes,No,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic)
+939,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+940,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Credit card (automatic)
+941,DSL,No,No,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+942,DSL,No,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+943,DSL,Yes,No,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic)
+944,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+945,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic)
+946,DSL,No,Yes,No,No,Yes,No,One year,Yes,Credit card (automatic)
+947,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check
+948,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Electronic check
+949,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic)
+950,Fiber optic,Yes,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic)
+951,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check
+952,DSL,No,No,No,No,No,No,One year,Yes,Electronic check
+953,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Credit card (automatic)
+954,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check
+955,DSL,Yes,Yes,Yes,No,No,Yes,One year,No,Electronic check
+956,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check
+957,Fiber optic,Yes,No,No,Yes,No,No,Two year,Yes,Credit card (automatic)
+958,DSL,No,Yes,Yes,No,No,Yes,Two year,Yes,Mailed check
+959,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic)
+960,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+961,DSL,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check
+962,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic)
+963,DSL,Yes,No,No,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+964,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Mailed check
+965,DSL,No,No,No,Yes,No,Yes,One year,No,Electronic check
+966,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic)
+967,DSL,Yes,Yes,Yes,Yes,No,No,Two year,Yes,Mailed check
+968,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,Yes,Electronic check
+969,Fiber optic,Yes,No,No,Yes,Yes,No,One year,Yes,Mailed check
+970,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+971,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,No,Electronic check
+972,DSL,Yes,No,No,No,No,Yes,One year,Yes,Electronic check
+973,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check
+974,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+975,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic)
+976,DSL,Yes,No,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic)
+977,Fiber optic,No,No,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic)
+978,DSL,No,No,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic)
+979,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Mailed check
+980,Fiber optic,Yes,No,Yes,No,No,No,One year,No,Bank transfer (automatic)
+981,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check
+982,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check
+983,DSL,Yes,No,No,Yes,No,No,One year,Yes,Electronic check
+984,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Mailed check
+985,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,No,Mailed check
+986,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check
+987,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+988,DSL,Yes,Yes,No,No,No,No,One year,No,Mailed check
+989,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check
+990,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check
+991,DSL,No,No,No,No,No,No,One year,No,Bank transfer (automatic)
+992,DSL,Yes,Yes,No,Yes,No,No,Two year,No,Bank transfer (automatic)
+993,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Electronic check
+994,DSL,Yes,Yes,No,Yes,Yes,No,Two year,No,Bank transfer (automatic)
+995,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check
+996,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic)
+997,DSL,No,No,No,No,No,No,One year,No,Electronic check
+998,DSL,Yes,Yes,Yes,No,No,No,Two year,No,Electronic check
+999,DSL,No,Yes,No,Yes,Yes,No,One year,No,Credit card (automatic)
+1000,DSL,Yes,Yes,Yes,No,No,No,Two year,Yes,Bank transfer (automatic)
+1001,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,No,Mailed check
+1002,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Mailed check
+1003,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check
+1004,DSL,Yes,No,Yes,No,No,No,One year,Yes,Credit card (automatic)
+1005,Fiber optic,No,No,Yes,No,No,No,One year,Yes,Bank transfer (automatic)
+1006,DSL,Yes,No,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic)
+1007,DSL,No,Yes,No,Yes,No,Yes,Two year,No,Bank transfer (automatic)
+1008,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1009,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic)
+1010,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1011,DSL,Yes,No,No,Yes,No,Yes,One year,Yes,Electronic check
+1012,DSL,Yes,No,Yes,Yes,No,No,One year,Yes,Credit card (automatic)
+1013,Fiber optic,Yes,Yes,No,No,Yes,No,Two year,Yes,Electronic check
+1014,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Mailed check
+1015,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check
+1016,DSL,No,Yes,No,Yes,No,No,One year,No,Electronic check
+1017,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic)
+1018,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic)
+1019,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Mailed check
+1020,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Credit card (automatic)
+1021,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Mailed check
+1022,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,No,Mailed check
+1023,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,No,Bank transfer (automatic)
+1024,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check
+1025,Fiber optic,No,Yes,Yes,No,No,Yes,One year,Yes,Electronic check
+1026,Fiber optic,No,Yes,No,Yes,No,Yes,One year,No,Bank transfer (automatic)
+1027,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check
+1028,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1029,DSL,Yes,No,No,Yes,No,Yes,One year,Yes,Mailed check
+1030,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Electronic check
+1031,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Electronic check
+1032,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Electronic check
+1033,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Electronic check
+1034,DSL,No,No,Yes,Yes,No,No,One year,Yes,Electronic check
+1035,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check
+1036,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check
+1037,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Electronic check
+1038,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic)
+1039,DSL,No,No,Yes,No,Yes,No,One year,Yes,Credit card (automatic)
+1040,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic)
+1041,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+1042,DSL,Yes,No,Yes,No,No,No,Two year,No,Credit card (automatic)
+1043,DSL,No,Yes,No,Yes,No,No,One year,Yes,Credit card (automatic)
+1044,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Mailed check
+1045,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+1046,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic)
+1047,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+1048,Fiber optic,No,Yes,Yes,No,No,Yes,One year,No,Credit card (automatic)
+1049,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+1050,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic)
+1051,DSL,Yes,No,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic)
+1052,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic)
+1053,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check
+1054,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic)
+1055,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check
+1056,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check
+1057,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,No,Mailed check
+1058,Fiber optic,Yes,No,Yes,Yes,No,Yes,One year,Yes,Bank transfer (automatic)
+1059,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Mailed check
+1060,DSL,No,Yes,Yes,Yes,Yes,No,One year,Yes,Electronic check
+1061,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Electronic check
+1062,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1063,DSL,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check
+1064,DSL,Yes,No,No,Yes,Yes,No,One year,No,Mailed check
+1065,DSL,Yes,No,Yes,No,No,No,One year,No,Credit card (automatic)
+1066,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic)
+1067,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Credit card (automatic)
+1068,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check
+1069,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check
+1070,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic)
+1071,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+1072,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check
+1073,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic)
+1074,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check
+1075,DSL,Yes,No,No,No,Yes,Yes,One year,No,Mailed check
+1076,DSL,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+1077,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check
+1078,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic)
+1079,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic)
+1080,DSL,No,Yes,No,Yes,Yes,Yes,Two year,No,Electronic check
+1081,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check
+1082,DSL,Yes,Yes,Yes,No,Yes,No,One year,No,Bank transfer (automatic)
+1083,DSL,Yes,Yes,No,Yes,Yes,No,One year,No,Credit card (automatic)
+1084,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+1085,DSL,No,Yes,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic)
+1086,Fiber optic,No,Yes,Yes,No,No,Yes,One year,No,Electronic check
+1087,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic)
+1088,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check
+1089,DSL,Yes,No,No,Yes,No,Yes,One year,No,Bank transfer (automatic)
+1090,Fiber optic,No,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic)
+1091,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic)
+1092,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1093,DSL,No,No,No,No,No,No,One year,Yes,Mailed check
+1094,DSL,Yes,Yes,No,No,No,No,One year,No,Electronic check
+1095,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic)
+1096,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,No,Credit card (automatic)
+1097,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Credit card (automatic)
+1098,DSL,Yes,Yes,No,No,No,No,One year,No,Credit card (automatic)
+1099,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic)
+1100,DSL,No,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic)
+1101,Fiber optic,No,No,No,No,Yes,No,One year,Yes,Electronic check
+1102,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check
+1103,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check
+1104,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,Yes,Mailed check
+1105,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1106,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,No,Electronic check
+1107,DSL,No,Yes,No,No,No,No,One year,Yes,Credit card (automatic)
+1108,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic)
+1109,Fiber optic,No,Yes,No,No,No,No,One year,No,Credit card (automatic)
+1110,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic)
+1111,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check
+1112,DSL,Yes,No,Yes,No,Yes,Yes,One year,Yes,Electronic check
+1113,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check
+1114,Fiber optic,Yes,Yes,No,No,Yes,No,One year,No,Bank transfer (automatic)
+1115,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+1116,DSL,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Mailed check
+1117,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1118,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check
+1119,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1120,DSL,No,Yes,Yes,No,No,No,One year,No,Mailed check
+1121,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic)
+1122,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check
+1123,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Electronic check
+1124,Fiber optic,Yes,No,No,Yes,No,Yes,One year,No,Credit card (automatic)
+1125,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic)
+1126,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic)
+1127,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+1128,Fiber optic,No,Yes,No,No,No,Yes,One year,No,Credit card (automatic)
+1129,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check
+1130,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic)
+1131,DSL,No,Yes,No,Yes,No,Yes,One year,Yes,Mailed check
+1132,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,No,Mailed check
+1133,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check
+1134,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Mailed check
+1135,Fiber optic,Yes,No,No,Yes,Yes,No,One year,No,Mailed check
+1136,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+1137,DSL,No,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic)
+1138,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check
+1139,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Mailed check
+1140,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1141,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic)
+1142,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check
+1143,Fiber optic,No,No,Yes,No,No,Yes,One year,Yes,Electronic check
+1144,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic)
+1145,DSL,No,Yes,No,No,No,No,Two year,No,Mailed check
+1146,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic)
+1147,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check
+1148,DSL,Yes,Yes,No,Yes,Yes,No,One year,No,Electronic check
+1149,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,No,Electronic check
+1150,DSL,No,No,No,Yes,Yes,No,Month-to-month,No,Mailed check
+1151,DSL,Yes,No,No,Yes,No,No,Two year,No,Bank transfer (automatic)
+1152,DSL,Yes,No,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic)
+1153,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+1154,DSL,No,Yes,No,No,Yes,No,One year,No,Bank transfer (automatic)
+1155,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1156,DSL,No,Yes,Yes,Yes,No,Yes,One year,No,Bank transfer (automatic)
+1157,DSL,Yes,No,No,Yes,Yes,No,One year,No,Electronic check
+1158,DSL,No,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic)
+1159,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic)
+1160,DSL,Yes,Yes,No,Yes,No,No,One year,No,Bank transfer (automatic)
+1161,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check
+1162,Fiber optic,No,Yes,No,No,No,No,One year,No,Bank transfer (automatic)
+1163,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check
+1164,DSL,Yes,No,Yes,Yes,No,No,Two year,Yes,Electronic check
+1165,DSL,No,No,Yes,Yes,No,Yes,Two year,No,Credit card (automatic)
+1166,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check
+1167,DSL,No,No,No,No,Yes,No,One year,Yes,Mailed check
+1168,DSL,No,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic)
+1169,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic)
+1170,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic)
+1171,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,Yes,Electronic check
+1172,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Mailed check
+1173,DSL,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic)
+1174,DSL,Yes,No,No,No,No,No,One year,Yes,Bank transfer (automatic)
+1175,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+1176,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check
+1177,Fiber optic,Yes,No,No,No,No,Yes,One year,Yes,Electronic check
+1178,DSL,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+1179,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+1180,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1181,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+1182,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic)
+1183,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic)
+1184,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1185,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check
+1186,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Mailed check
+1187,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Credit card (automatic)
+1188,Fiber optic,No,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic)
+1189,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Mailed check
+1190,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Mailed check
+1191,DSL,No,Yes,No,Yes,No,Yes,One year,No,Mailed check
+1192,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Mailed check
+1193,DSL,No,No,No,No,No,No,One year,Yes,Bank transfer (automatic)
+1194,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Mailed check
+1195,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+1196,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check
+1197,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,No,Electronic check
+1198,DSL,No,No,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic)
+1199,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check
+1200,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+1201,DSL,Yes,No,No,Yes,No,Yes,One year,No,Credit card (automatic)
+1202,DSL,Yes,No,Yes,No,Yes,Yes,One year,No,Mailed check
+1203,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,No,Mailed check
+1204,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic)
+1205,DSL,Yes,Yes,No,Yes,No,No,Two year,No,Electronic check
+1206,DSL,No,Yes,No,No,No,Yes,Two year,Yes,Credit card (automatic)
+1207,DSL,No,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check
+1208,DSL,Yes,Yes,Yes,No,Yes,No,One year,No,Electronic check
+1209,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,Yes,Credit card (automatic)
+1210,Fiber optic,No,No,No,Yes,Yes,Yes,One year,No,Electronic check
+1211,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Credit card (automatic)
+1212,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check
+1213,DSL,Yes,Yes,No,No,No,Yes,Two year,No,Bank transfer (automatic)
+1214,DSL,No,No,Yes,No,No,Yes,Two year,No,Credit card (automatic)
+1215,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Electronic check
+1216,DSL,No,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic)
+1217,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic)
+1218,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+1219,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,Yes,Credit card (automatic)
+1220,DSL,Yes,Yes,No,Yes,No,Yes,Two year,No,Mailed check
+1221,DSL,Yes,No,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic)
+1222,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,No,Credit card (automatic)
+1223,Fiber optic,No,No,No,No,No,Yes,One year,No,Bank transfer (automatic)
+1224,Fiber optic,No,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic)
+1225,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check
+1226,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic)
+1227,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Electronic check
+1228,DSL,Yes,Yes,Yes,No,No,No,One year,No,Credit card (automatic)
+1229,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+1230,DSL,No,No,No,Yes,No,No,Month-to-month,No,Credit card (automatic)
+1231,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check
+1232,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+1233,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check
+1234,DSL,Yes,No,Yes,No,Yes,Yes,Two year,No,Credit card (automatic)
+1235,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check
+1236,DSL,No,No,Yes,No,Yes,No,One year,Yes,Electronic check
+1237,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic)
+1238,Fiber optic,No,Yes,No,No,No,No,One year,No,Electronic check
+1239,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,No,Electronic check
+1240,DSL,No,Yes,Yes,No,No,No,One year,Yes,Credit card (automatic)
+1241,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Mailed check
+1242,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,One year,No,Credit card (automatic)
+1243,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check
+1244,DSL,No,No,Yes,Yes,Yes,Yes,One year,No,Electronic check
+1245,DSL,No,Yes,No,Yes,No,No,One year,Yes,Mailed check
+1246,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic)
+1247,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,No,Electronic check
+1248,Fiber optic,No,Yes,No,Yes,Yes,No,One year,Yes,Electronic check
+1249,Fiber optic,Yes,No,No,No,Yes,No,One year,Yes,Credit card (automatic)
+1250,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check
+1251,DSL,Yes,No,No,Yes,No,Yes,Two year,No,Mailed check
+1252,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Mailed check
+1253,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+1254,DSL,No,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1255,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic)
+1256,Fiber optic,No,No,No,No,Yes,No,One year,No,Electronic check
+1257,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,No,Electronic check
+1258,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Electronic check
+1259,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+1260,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+1261,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic)
+1262,DSL,Yes,No,Yes,No,No,No,Two year,No,Bank transfer (automatic)
+1263,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check
+1264,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+1265,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check
+1266,DSL,No,No,No,No,Yes,Yes,One year,Yes,Electronic check
+1267,DSL,Yes,Yes,No,Yes,No,No,One year,Yes,Electronic check
+1268,DSL,No,No,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+1269,DSL,No,No,Yes,Yes,No,No,One year,No,Credit card (automatic)
+1270,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Mailed check
+1271,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic)
+1272,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1273,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic)
+1274,DSL,Yes,No,Yes,No,Yes,No,Two year,No,Credit card (automatic)
+1275,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+1276,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+1277,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic)
+1278,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+1279,DSL,Yes,No,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic)
+1280,DSL,Yes,Yes,Yes,No,No,No,Two year,Yes,Credit card (automatic)
+1281,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Mailed check
+1282,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+1283,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,No,Mailed check
+1284,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+1285,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check
+1286,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,No,Credit card (automatic)
+1287,DSL,No,Yes,No,No,No,Yes,Two year,Yes,Electronic check
+1288,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,No,Credit card (automatic)
+1289,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Electronic check
+1290,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic)
+1291,DSL,No,No,Yes,Yes,No,Yes,One year,Yes,Mailed check
+1292,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Credit card (automatic)
+1293,DSL,No,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic)
+1294,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic)
+1295,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic)
+1296,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check
+1297,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check
+1298,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic)
+1299,Fiber optic,No,No,Yes,Yes,No,No,Two year,Yes,Electronic check
+1300,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check
+1301,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Electronic check
+1302,DSL,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check
+1303,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check
+1304,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+1305,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+1306,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Electronic check
+1307,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check
+1308,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic)
+1309,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic)
+1310,Fiber optic,No,No,Yes,No,Yes,No,One year,Yes,Credit card (automatic)
+1311,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check
+1312,DSL,No,No,Yes,No,No,No,One year,Yes,Bank transfer (automatic)
+1313,DSL,No,Yes,No,Yes,No,Yes,Two year,No,Mailed check
+1314,DSL,No,No,No,Yes,No,No,One year,Yes,Mailed check
+1315,DSL,No,Yes,No,Yes,Yes,No,Two year,No,Mailed check
+1316,DSL,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic)
+1317,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic)
+1318,DSL,Yes,Yes,No,No,No,No,Two year,No,Bank transfer (automatic)
+1319,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check
+1320,DSL,No,No,Yes,No,No,No,One year,No,Mailed check
+1321,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic)
+1322,DSL,No,Yes,Yes,Yes,No,No,Two year,No,Mailed check
+1323,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,No,Electronic check
+1324,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,Yes,Bank transfer (automatic)
+1325,DSL,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check
+1326,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1327,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1328,DSL,No,Yes,Yes,No,No,No,Two year,No,Credit card (automatic)
+1329,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1330,DSL,No,No,No,No,Yes,No,Two year,No,Credit card (automatic)
+1331,DSL,No,Yes,Yes,Yes,No,No,One year,No,Bank transfer (automatic)
+1332,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check
+1333,DSL,Yes,Yes,No,No,Yes,No,One year,No,Electronic check
+1334,DSL,No,No,Yes,No,No,No,Two year,No,Credit card (automatic)
+1335,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic)
+1336,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Mailed check
+1337,DSL,Yes,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic)
+1338,Fiber optic,Yes,No,Yes,No,No,No,One year,No,Credit card (automatic)
+1339,DSL,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+1340,DSL,No,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic)
+1341,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check
+1342,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,No,Credit card (automatic)
+1343,DSL,No,No,Yes,Yes,No,Yes,One year,Yes,Credit card (automatic)
+1344,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic)
+1345,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Credit card (automatic)
+1346,Fiber optic,Yes,Yes,No,No,Yes,No,Two year,Yes,Bank transfer (automatic)
+1347,DSL,Yes,Yes,No,Yes,Yes,No,Two year,No,Mailed check
+1348,DSL,No,Yes,Yes,Yes,No,No,Two year,Yes,Credit card (automatic)
+1349,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check
+1350,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Mailed check
+1351,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check
+1352,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check
+1353,DSL,No,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check
+1354,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check
+1355,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,No,Credit card (automatic)
+1356,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+1357,DSL,Yes,No,Yes,No,No,Yes,Two year,Yes,Credit card (automatic)
+1358,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic)
+1359,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+1360,Fiber optic,Yes,No,No,No,No,No,One year,No,Credit card (automatic)
+1361,DSL,No,Yes,No,No,No,No,One year,No,Bank transfer (automatic)
+1362,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Mailed check
+1363,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check
+1364,DSL,Yes,No,Yes,Yes,Yes,No,One year,No,Electronic check
+1365,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check
+1366,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+1367,DSL,No,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic)
+1368,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic)
+1369,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check
+1370,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check
+1371,DSL,Yes,Yes,No,Yes,Yes,No,Two year,Yes,Mailed check
+1372,Fiber optic,Yes,Yes,No,Yes,No,No,One year,Yes,Electronic check
+1373,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check
+1374,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1375,Fiber optic,Yes,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic)
+1376,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Mailed check
+1377,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+1378,DSL,No,Yes,Yes,No,No,Yes,One year,No,Credit card (automatic)
+1379,DSL,Yes,No,No,No,Yes,No,One year,Yes,Electronic check
+1380,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic)
+1381,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Mailed check
+1382,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1383,DSL,Yes,Yes,No,Yes,No,Yes,Two year,No,Bank transfer (automatic)
+1384,DSL,Yes,Yes,No,Yes,Yes,No,Two year,Yes,Credit card (automatic)
+1385,Fiber optic,Yes,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic)
+1386,DSL,Yes,No,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic)
+1387,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check
+1388,Fiber optic,No,No,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic)
+1389,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic)
+1390,DSL,No,Yes,No,Yes,No,Yes,One year,Yes,Electronic check
+1391,Fiber optic,No,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic)
+1392,DSL,No,No,Yes,No,No,No,One year,Yes,Credit card (automatic)
+1393,DSL,Yes,No,Yes,Yes,No,No,One year,Yes,Mailed check
+1394,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check
+1395,DSL,Yes,No,Yes,Yes,No,No,One year,No,Mailed check
+1396,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check
+1397,Fiber optic,Yes,No,No,No,No,No,One year,No,Bank transfer (automatic)
+1398,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+1399,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Mailed check
+1400,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check
+1401,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+1402,DSL,No,No,No,Yes,No,No,One year,No,Bank transfer (automatic)
+1403,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1404,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check
+1405,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Mailed check
+1406,DSL,Yes,No,No,Yes,Yes,No,Two year,No,Electronic check
+1407,DSL,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic)
+1408,DSL,Yes,No,No,No,Yes,No,One year,Yes,Credit card (automatic)
+1409,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Mailed check
+1410,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check
+1411,DSL,Yes,No,No,No,Yes,No,Two year,Yes,Electronic check
+1412,DSL,Yes,Yes,No,Yes,Yes,No,One year,Yes,Mailed check
+1413,DSL,No,Yes,Yes,Yes,No,No,Two year,No,Bank transfer (automatic)
+1414,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check
+1415,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Credit card (automatic)
+1416,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Electronic check
+1417,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+1418,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Bank transfer (automatic)
+1419,Fiber optic,Yes,Yes,No,No,Yes,No,Two year,Yes,Credit card (automatic)
+1420,DSL,No,No,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+1421,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check
+1422,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Mailed check
+1423,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+1424,Fiber optic,No,No,Yes,Yes,No,Yes,One year,No,Bank transfer (automatic)
+1425,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Credit card (automatic)
+1426,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic)
+1427,Fiber optic,Yes,Yes,No,No,Yes,No,One year,No,Mailed check
+1428,DSL,Yes,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic)
+1429,DSL,No,Yes,Yes,No,No,No,One year,Yes,Mailed check
+1430,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,No,Mailed check
+1431,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,No,Credit card (automatic)
+1432,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic)
+1433,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Electronic check
+1434,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic)
+1435,Fiber optic,No,Yes,No,No,No,Yes,One year,No,Mailed check
+1436,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic)
+1437,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic)
+1438,Fiber optic,Yes,Yes,Yes,No,No,No,One year,Yes,Bank transfer (automatic)
+1439,Fiber optic,No,No,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic)
+1440,DSL,Yes,Yes,No,No,Yes,No,One year,No,Mailed check
+1441,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic)
+1442,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic)
+1443,DSL,Yes,No,No,No,No,No,Two year,No,Mailed check
+1444,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,One year,No,Bank transfer (automatic)
+1445,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check
+1446,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,No,Bank transfer (automatic)
+1447,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,No,Bank transfer (automatic)
+1448,DSL,No,No,Yes,Yes,No,No,Two year,No,Credit card (automatic)
+1449,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic)
+1450,DSL,No,No,No,Yes,Yes,No,One year,No,Mailed check
+1451,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Mailed check
+1452,Fiber optic,Yes,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic)
+1453,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic)
+1454,Fiber optic,No,No,Yes,No,No,Yes,One year,No,Credit card (automatic)
+1455,DSL,No,Yes,No,No,No,Yes,One year,Yes,Electronic check
+1456,DSL,Yes,Yes,Yes,No,No,No,One year,No,Electronic check
+1457,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Mailed check
+1458,DSL,No,Yes,Yes,Yes,No,Yes,Two year,No,Electronic check
+1459,DSL,No,No,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic)
+1460,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic)
+1461,DSL,Yes,Yes,No,No,Yes,Yes,Two year,No,Credit card (automatic)
+1462,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic)
+1463,DSL,Yes,No,No,Yes,Yes,No,One year,Yes,Credit card (automatic)
+1464,Fiber optic,Yes,No,No,Yes,No,Yes,Two year,No,Electronic check
+1465,DSL,No,No,No,Yes,Yes,No,One year,No,Bank transfer (automatic)
+1466,DSL,No,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic)
+1467,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+1468,Fiber optic,No,No,No,No,Yes,No,Two year,No,Bank transfer (automatic)
+1469,Fiber optic,Yes,No,Yes,Yes,Yes,No,One year,Yes,Electronic check
+1470,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check
+1471,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,No,Credit card (automatic)
+1472,DSL,Yes,No,No,No,Yes,No,One year,Yes,Mailed check
+1473,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check
+1474,Fiber optic,Yes,Yes,No,No,No,Yes,One year,No,Electronic check
+1475,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check
+1476,Fiber optic,Yes,No,Yes,Yes,No,No,One year,Yes,Credit card (automatic)
+1477,DSL,Yes,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic)
+1478,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic)
+1479,Fiber optic,Yes,No,No,Yes,No,No,Two year,Yes,Bank transfer (automatic)
+1480,Fiber optic,No,Yes,Yes,Yes,No,No,One year,Yes,Mailed check
+1481,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+1482,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,No,Bank transfer (automatic)
+1483,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check
+1484,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic)
+1485,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic)
+1486,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic)
+1487,DSL,Yes,No,Yes,No,No,Yes,One year,Yes,Credit card (automatic)
+1488,DSL,No,No,No,Yes,Yes,Yes,One year,No,Mailed check
+1489,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Mailed check
+1490,DSL,No,Yes,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic)
+1491,DSL,Yes,Yes,No,No,No,Yes,One year,Yes,Electronic check
+1492,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Mailed check
+1493,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check
+1494,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic)
+1495,DSL,Yes,Yes,Yes,Yes,No,No,One year,Yes,Credit card (automatic)
+1496,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+1497,DSL,Yes,Yes,Yes,No,No,No,One year,No,Bank transfer (automatic)
+1498,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check
+1499,DSL,Yes,No,Yes,No,No,Yes,Two year,Yes,Mailed check
+1500,DSL,No,Yes,No,No,Yes,No,One year,Yes,Bank transfer (automatic)
+1501,DSL,No,No,Yes,Yes,No,Yes,Two year,Yes,Electronic check
+1502,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check
+1503,DSL,No,Yes,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic)
+1504,DSL,No,Yes,No,No,No,No,One year,No,Credit card (automatic)
+1505,Fiber optic,Yes,No,No,Yes,No,Yes,One year,No,Electronic check
+1506,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+1507,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,No,Mailed check
+1508,DSL,No,Yes,No,No,Yes,Yes,Two year,Yes,Credit card (automatic)
+1509,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic)
+1510,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Electronic check
+1511,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check
+1512,DSL,No,No,Yes,No,Yes,Yes,One year,No,Electronic check
+1513,Fiber optic,No,Yes,No,Yes,No,No,One year,No,Bank transfer (automatic)
+1514,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Mailed check
+1515,DSL,No,Yes,No,Yes,Yes,Yes,One year,Yes,Electronic check
+1516,DSL,Yes,Yes,No,No,Yes,No,Two year,Yes,Bank transfer (automatic)
+1517,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Electronic check
+1518,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,No,Bank transfer (automatic)
+1519,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic)
+1520,DSL,No,No,Yes,Yes,No,No,Two year,No,Mailed check
+1521,Fiber optic,Yes,Yes,No,No,No,Yes,One year,No,Bank transfer (automatic)
+1522,Fiber optic,Yes,No,Yes,No,No,No,One year,Yes,Electronic check
+1523,DSL,No,Yes,Yes,Yes,No,No,One year,Yes,Electronic check
+1524,DSL,No,No,No,Yes,No,No,One year,Yes,Electronic check
+1525,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+1526,DSL,Yes,No,Yes,No,No,Yes,One year,Yes,Electronic check
+1527,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,No,Electronic check
+1528,DSL,No,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic)
+1529,Fiber optic,No,Yes,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic)
+1530,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Mailed check
+1531,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+1532,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check
+1533,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic)
+1534,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,No,Bank transfer (automatic)
+1535,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+1536,Fiber optic,Yes,Yes,Yes,No,No,No,One year,No,Electronic check
+1537,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Electronic check
+1538,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic)
+1539,DSL,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Mailed check
+1540,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,No,Electronic check
+1541,DSL,No,No,Yes,Yes,No,Yes,One year,No,Bank transfer (automatic)
+1542,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Bank transfer (automatic)
+1543,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic)
+1544,DSL,No,No,No,No,Yes,No,One year,No,Mailed check
+1545,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic)
+1546,DSL,Yes,Yes,No,No,Yes,No,One year,Yes,Electronic check
+1547,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic)
+1548,Fiber optic,No,No,No,Yes,No,No,One year,Yes,Electronic check
+1549,DSL,Yes,No,Yes,No,No,No,One year,No,Electronic check
+1550,DSL,Yes,No,Yes,No,No,Yes,One year,No,Bank transfer (automatic)
+1551,DSL,No,Yes,No,Yes,Yes,Yes,One year,Yes,Mailed check
+1552,Fiber optic,Yes,Yes,No,Yes,No,No,One year,Yes,Bank transfer (automatic)
+1553,Fiber optic,No,No,No,No,No,No,Two year,No,Credit card (automatic)
+1554,DSL,Yes,No,Yes,No,Yes,No,One year,No,Credit card (automatic)
+1555,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic)
+1556,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,No,Mailed check
+1557,DSL,Yes,No,No,No,No,No,Two year,Yes,Bank transfer (automatic)
+1558,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check
+1559,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic)
+1560,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Electronic check
+1561,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,Yes,Mailed check
+1562,DSL,Yes,Yes,No,No,No,Yes,One year,No,Electronic check
+1563,DSL,Yes,Yes,Yes,No,No,No,Two year,Yes,Electronic check
+1564,DSL,No,Yes,No,Yes,Yes,No,One year,No,Mailed check
+1565,DSL,No,No,No,Yes,Yes,No,One year,No,Credit card (automatic)
+1566,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic)
+1567,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic)
+1568,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Mailed check
+1569,DSL,Yes,Yes,No,No,No,No,One year,Yes,Credit card (automatic)
+1570,DSL,Yes,No,Yes,Yes,Yes,No,One year,No,Mailed check
+1571,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check
+1572,DSL,No,Yes,No,Yes,Yes,Yes,Two year,No,Credit card (automatic)
+1573,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check
+1574,Fiber optic,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Mailed check
+1575,DSL,No,No,Yes,Yes,No,Yes,One year,No,Electronic check
+1576,Fiber optic,No,No,Yes,Yes,Yes,No,Two year,No,Mailed check
+1577,Fiber optic,No,Yes,No,Yes,No,Yes,One year,Yes,Credit card (automatic)
+1578,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,No,Bank transfer (automatic)
+1579,DSL,Yes,Yes,No,No,No,Yes,One year,No,Bank transfer (automatic)
+1580,DSL,Yes,Yes,No,Yes,No,No,Two year,Yes,Bank transfer (automatic)
+1581,Fiber optic,Yes,No,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic)
+1582,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Mailed check
+1583,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Mailed check
+1584,Fiber optic,No,No,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic)
+1585,DSL,Yes,No,Yes,Yes,No,Yes,Two year,No,Electronic check
+1586,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic)
+1587,DSL,No,Yes,No,No,No,Yes,Two year,Yes,Mailed check
+1588,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic)
+1589,Fiber optic,No,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic)
+1590,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check
+1591,DSL,Yes,Yes,No,Yes,No,Yes,One year,Yes,Mailed check
+1592,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic)
+1593,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic)
+1594,DSL,No,No,Yes,No,No,Yes,One year,Yes,Electronic check
+1595,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic)
+1596,DSL,Yes,Yes,Yes,No,No,Yes,One year,No,Bank transfer (automatic)
+1597,DSL,No,No,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic)
+1598,Fiber optic,Yes,No,No,Yes,No,Yes,One year,Yes,Electronic check
+1599,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic)
+1600,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Mailed check
+1601,DSL,Yes,Yes,No,No,Yes,No,One year,Yes,Bank transfer (automatic)
+1602,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,Yes,Electronic check
+1603,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Electronic check
+1604,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Electronic check
+1605,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic)
+1606,DSL,Yes,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic)
+1607,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check
+1608,DSL,No,No,No,Yes,Yes,No,One year,Yes,Electronic check
+1609,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Mailed check
+1610,DSL,No,Yes,No,Yes,Yes,No,Two year,No,Bank transfer (automatic)
+1611,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic)

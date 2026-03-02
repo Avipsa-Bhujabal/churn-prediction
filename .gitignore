@@ -1,0 +1,28 @@
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and Run Data
+logs/
+mlruns/
+*.log
+
+# Databases and Models
+data/*.db
+data/*.sqlite
+models/*.pkl
+models/*.joblib
+
+# Testing
+.pytest_cache/
+
+# Note: We are allowing 'analytics/data/*.csv' to be committed to show the Power BI output, 
+# but usually large CSVs are ignored.
+data/Telco-Customer-Churn.csv

@@ -1,0 +1,14 @@
+project_name: "churn_prediction"
+
+data:
+  db_path: "sqlite:///data/churn_data.db"
+  table_name: "customers"
+  target_col: "churn"
+
+model:
+  experiment_name: "churn_prediction_experiment"
+  saved_model_path: "models/"
+
+features:
+  numerical_cols: ["tenure", "MonthlyCharges", "TotalCharges"]
+  categorical_cols: ["gender", "SeniorCitizen", "Partner", "Dependents", "PhoneService", "MultipleLines", "InternetService", "OnlineSecurity", "OnlineBackup", "DeviceProtection", "TechSupport", "StreamingTV", "StreamingMovies", "Contract", "PaperlessBilling", "PaymentMethod"]
