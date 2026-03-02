@@ -23,6 +23,5 @@ models/*.joblib
 # Testing
 .pytest_cache/
 
-# Note: We are allowing 'analytics/data/*.csv' to be committed to show the Power BI output, 
-# but usually large CSVs are ignored.
+# Note: Usually large CSVs are ignored, but we are keeping the sample raw data
 data/Telco-Customer-Churn.csv
